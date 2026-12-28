@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Procedimentos da Refinaria</title>
+<meta name="claude:search" content="Painel gerencial de validade de procedimentos. Mostra vencidos, a vencer e vigentes numa linha do tempo de blocos, com busca, agenda de revisões, nivelamento de carga, carteira por responsável, importação de planilha e relatórios.">
+<meta name="description" content="Controle de validade, revisão e responsáveis dos procedimentos da Refinaria.">
+<meta name="theme-color" content="#08393a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Procedimentos">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+  <div class="marca"><img src="icones/icone.svg" alt="" width="34" height="34"><div><b>Procedimentos</b><span>Refinaria</span></div></div>
+  <nav id="nav" aria-label="Seções"></nav>
+  <div class="topo-acoes" id="topoAcoes"></div>
+</header>
+<main id="conteudo" tabindex="-1"></main>
+<dialog id="folha" aria-label="Detalhes"></dialog>
+<div id="avisos" role="status" aria-live="polite"></div>
+<input type="file" id="arquivo" accept=".xlsx,.xls,.csv,.json" hidden>
+<script src="dados/base.js"></script>
+<script src="js/nucleo.js"></script>
+<script src="js/saidas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
